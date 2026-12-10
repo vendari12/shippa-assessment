@@ -1,0 +1,13 @@
+[book]
+title = "Shipment status"
+authors = ["Elijah Bassey"]
+description = "How the latest shipment status is reduced from an unordered scan list."
+language = "en"
+src = "docs"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
